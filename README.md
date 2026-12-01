@@ -7,6 +7,7 @@ Hand-built HTML, CSS and JavaScript. No framework, no build step. Hosted free on
 ## Links
 
 - Senay's portfolio: https://senayak19.github.io/ (door 1 and "Open Senay's portfolio")
+- Lucas's portfolio: https://goals-grades-and-growth.lovable.app/ (door 2 and "Open Lucas's portfolio")
 
 ## Still to fill in
 
@@ -15,7 +16,6 @@ Search `index.html` for `EDIT:` and for `class="todo"` (shown with a dotted unde
 | What | Where |
 |---|---|
 | Group name (optional) | the projection title (`id="group-name"`) and `<title>` |
-| Lucas's portfolio link | door 2 `href` and the "Open Lucas's portfolio" link, same steps |
 | More about Lucas (optional) | his line in "The two prisoners" |
 | The podcast | the YouTube embed (video) or an audio player in "The podcast" |
 | Missing texts | "What we read this year" and the carvings on the cave wall |
