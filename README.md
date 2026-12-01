@@ -4,6 +4,10 @@ Our Grade 12 English group site, by Senay Aklilu and Lucas Syfridis (Mr. Freitas
 
 Hand-built HTML, CSS and JavaScript. No framework, no build step. Hosted free on GitHub Pages.
 
+## Links
+
+- Senay's portfolio: https://senayak19.github.io/ (door 1 and "Open Senay's portfolio")
+
 ## Still to fill in
 
 Search `index.html` for `EDIT:` and for `class="todo"` (shown with a dotted underline on the page).
@@ -11,7 +15,6 @@ Search `index.html` for `EDIT:` and for `class="todo"` (shown with a dotted unde
 | What | Where |
 |---|---|
 | Group name (optional) | the projection title (`id="group-name"`) and `<title>` |
-| Senay's portfolio link | door 1 `href` and the "Open Senay's portfolio" link. Remove `data-pending` from both and change the door's `aria-label` to "Senay Aklilu's portfolio". **The Lovable portfolio has to be published first**: the preview link only works for people logged in to Lovable. |
 | Lucas's portfolio link | door 2 `href` and the "Open Lucas's portfolio" link, same steps |
 | More about Lucas (optional) | his line in "The two prisoners" |
 | The podcast | the YouTube embed (video) or an audio player in "The podcast" |
